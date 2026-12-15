@@ -39,6 +39,12 @@ iframe {
   color: #fff;
   text-decoration: none;
 }
+/* テキストボックス */
+.text-box1 {
+  background-color: black;
+  color: white;
+  opacity: 0.5;
+}
 
 /* かみさまのいるところ　メニュー */
 .kamimenu {
