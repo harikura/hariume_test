@@ -11,10 +11,15 @@ html, body {
     background: transparent !important; } 
 
 /*スクロールバー装飾*/
-/* 縦横どちらもスクロールさせない */
-.no-scroll {
-  overflow: hidden;
+html, body {
+  overflow: hidden; /* スクロール自体も不要なら hidden に変更 */
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* 旧Edge・IE */
 }
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none; /* Chrome・Safari・Edge */}
 </style>
 </head>
 <body>
