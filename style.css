@@ -1,5 +1,11 @@
 
 /* ページ全体 */
+html, body {
+    margin: 0;
+    width: 100%;
+    height: 100%;
+}
+
 body {
   margin: 0;
   background-image: url("images/img.jpg");
@@ -58,12 +64,13 @@ iframe {
 
 
 /* スクロールバー装飾　*/
-.scroll-box {
-  overflow: auto; /* スクロール可能にする */
-  scrollbar-width: none; /* Firefox */
-  -ms-overflow-style: none; /* 旧Edge・IE */
+::-webkit-scrollbar {
+  width: 15px;
 }
-
-.scroll-box::-webkit-scrollbar {
-  display: none; /* Chrome・Safari・Edge */
+::-webkit-scrollbar-track {
+  background-color: #3b3b3b;
+}
+::-webkit-scrollbar-thumb {
+  background-color: #00354e;
+  border-radius: 15px;
 }
