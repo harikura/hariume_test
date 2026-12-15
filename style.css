@@ -39,6 +39,15 @@ iframe {
   color: #fff;
   text-decoration: none;
 }
+
+/* テキストボックス　タイトル用 */
+.text-box-title1 {
+  background-color: rgba(0, 0, 0, 0.5); /* テスト用に半透明の黒にしてみる */
+  color: #ffffff;                       /* 文字を白にする */
+  padding: 5px;                          /* 文字の周りの余白 */
+  border-radius: 8px;                     /* 角を少し丸くする */
+}
+
 /* テキストボックス */
 .text-box1 {
   background-color: rgba(0, 0, 0, 0.5); /* テスト用に半透明の黒にしてみる */
