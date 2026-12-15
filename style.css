@@ -90,3 +90,10 @@ iframe {
 :root {
   color-scheme: light;
 }
+
+.kaisei-decol-regular {
+  font-family: "Kaisei Decol", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
