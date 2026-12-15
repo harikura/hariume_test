@@ -41,9 +41,10 @@ iframe {
 }
 /* テキストボックス */
 .text-box1 {
-  background-color: black;
-  color: white;
-  opacity: 0.5;
+  background-color: rgba(0, 0, 0, 0.5); /* テスト用に半透明の黒にしてみる */
+  color: #ffffff;                       /* 文字を白にする */
+  padding: 20px;
+  border-radius: 8px;
 }
 
 /* かみさまのいるところ　メニュー */
