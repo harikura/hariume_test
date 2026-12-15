@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <title>テスト用ホームページ</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+/*背景画像リセット*/
+html, body {
+    background: transparent !important; } 
+
+/*スクロールバー装飾*/
+html, body {
+  overflow: auto; /* スクロール自体も不要なら hidden に変更 */
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* 旧Edge・IE */
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none; /* Chrome・Safari・Edge */}
+</style>
+</head>
+<body>
+<h3>かみさまのいるところ</h3>
+
+<div class="container">
+ <!-- 左側：メニュー -->
+  <nav class="kamimenu">
+
+    <a href="page-c-2.html"
+       target="kamimainFrame">
+       世界観
+    </a>
+
+    <a href="page-c-3.html"
+       target="kamimainFrame">
+       用語集
+    </a>
+
+    <a href="page-c-4.html"
+       target="kamimainFrame"
+       onclick="changeBg('images/img3.jpg')">
+       登場人物
+    </a>
+
+  </nav>
+  <!-- 右側：ページ表示 -->
+  <iframe
+    id="kamimainFrame"
+    name="kamimainFrame"
+    src="page-c-1.html">
+  </iframe>
+
+
+</div>
+
+<script>
+function changeBg(image) {
+  document.body.style.backgroundImage =
+    `url("${image}")`;
+}
+</script>
+</body>
+</html>
